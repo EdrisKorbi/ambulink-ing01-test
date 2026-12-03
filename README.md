@@ -9,11 +9,24 @@ ambulances on a flat coordinate grid (kilometres), and estimates an ETA for each
 
 Run it with:
 ```
-python3 dispatch.py
+python3 main.py
 ```
 Run the tests with:
 ```
 python3 -m unittest test_dispatch.py -v
+```
+
+## Project layout
+
+```
+main.py                      # thin entry point
+dispatch_engine/
+    models.py                 # Ambulance, EmergencyCall, Assignment
+    geometry.py                # distance / travel-time helpers
+    assigner.py                # the core greedy assignment logic
+    fixtures.py                 # fictional 5-ambulance / 10-call dataset
+    report.py                   # console table formatting
+test_dispatch.py              # unit tests
 ```
 
 ## My logic (criteria, limits, improvements)

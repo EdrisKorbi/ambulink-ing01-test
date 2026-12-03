@@ -4,7 +4,10 @@ Run with: python3 -m unittest test_dispatch.py
 """
 
 import unittest
-from dispatch import Ambulance, EmergencyCall, assign_calls, distance
+
+from dispatch_engine.assigner import assign_calls
+from dispatch_engine.geometry import distance
+from dispatch_engine.models import Ambulance, EmergencyCall
 
 
 class TestDispatchLogic(unittest.TestCase):
